@@ -1,0 +1,6 @@
+{
+  "name": "Bulk Image Generator AI",
+  "description": "Bulk AI image generator for Android powered by Cloudflare Workers AI and FLUX.1 Schnell with queue management, local prompt lists, gallery, and ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

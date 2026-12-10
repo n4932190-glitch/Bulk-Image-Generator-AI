@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Bulk Image Generator AI</string>
+    <string name="notification_channel_id">bulk_generation_channel</string>
+    <string name="notification_channel_name">Bulk Image Generation</string>
+    <string name="notification_channel_description">Shows live progress while generating bulk AI images</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_prompts">Prompts</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_settings">Settings</string>
+</resources>
